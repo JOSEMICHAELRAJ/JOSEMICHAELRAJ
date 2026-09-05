@@ -9,9 +9,8 @@
 
 ### 🚀 About Me
 
-- I'm currently working on **[project name]**
--  I'm currently learning **[technology you're learning]**
--  I'm looking to collaborate on **[type of project]**
+- I'm currently working on Journal_Regret
+-  I'm currently learning AWS Certified Cloud Practitioner
 -  Ask me about **JavaScript, React, Node.js, REST APIs**
 -  How to reach me:josemichaelrajd18@gmail.com
 
