@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Jose Michael Raj. I sketch before I build. Full-stack developer and UI designer in Chennai, open to 2027 roles. A red and gold armored helmet powers up beside the name.">
+<img src="./assets/banner.svg" width="100%" alt="Jose Michael Raj. I sketch before I build. Full-stack developer and UI designer in Chennai, open to 2027 roles. A red and gold armored suit flies past a setting sun above a city skyline.">
 
 I'm a final-year B.Tech IT student at Loyola-ICAM College of Engineering and Technology. I like problems where software meets real people, and I take them from the first sketch to the deployed app. I graduate in April 2027 and I'm **open to 2027 roles**.
 
