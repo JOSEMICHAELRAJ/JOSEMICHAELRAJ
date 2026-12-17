@@ -1,6 +1,6 @@
-<img src="./assets/banner.svg" width="100%" alt="Jose Michael Raj. I sketch before I build. Full-stack developer and UI designer in Chennai, open to 2027 roles. A red and gold armored suit flies past a setting sun above a city skyline.">
+<img src="./assets/banner.svg" width="100%" alt="Jose Michael Raj. I sketch before I build. Full-stack developer and UI designer in Chennai. The sun sets behind a city skyline.">
 
-I'm a final-year B.Tech IT student at Loyola-ICAM College of Engineering and Technology. I like problems where software meets real people, and I take them from the first sketch to the deployed app. I graduate in April 2027 and I'm **open to 2027 roles**.
+I'm a final-year B.Tech IT student at Loyola-ICAM College of Engineering and Technology. I like problems where software meets real people, and I take them from the first sketch to the deployed app. I graduate in April 2027.
 
 **[Portfolio](https://portfolio-gamma-drab-8qr3a5pf92.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/jose-michael-raj-d-b60649297/)** · **[X](https://x.com/JoseMichaelRajD)** · **[Email](mailto:josemichaelrajd18@gmail.com)**
 
